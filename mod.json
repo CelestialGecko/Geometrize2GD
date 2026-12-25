@@ -1,0 +1,83 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"resources": {
+		"spritesheets": {
+			"ImageButton": [
+				"res/geoArtToolBtn.png"
+			]
+		}
+	},
+	"id": "grian.geometrize2gd",
+	"name": "Geometrize2GD",
+	"version": "v1.0.0",
+	"developer": "Grian",
+	"description": "A mod that imports files to GD",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3",
+		"alphalaneous.editortab_api": {
+			"version": "v3.0.0-beta.5",
+			"required": true
+		}
+	},
+	"links": {
+		"community": "https://celestialgecko.github.io/discord/",
+		"source": "https://github.com/CelestialGecko/Art-importer",
+		"homepage": "https://www.youtube.com/@Geck"
+	},
+	"settings": {
+		"Rectangles": {
+			"name": "Use rectangles",
+			"description": "Will use rectangle objects including rotated ones if present.\nGiven the nature of Geometrize rectangles this may <cr>not</c> look perfect.",
+			"type": "bool",
+			"default": false
+		},
+		"Circles": {
+			"name": "Use circles",
+			"description": "Will use circles, ellipses and rotated ellipses.",
+			"type": "bool",
+			"default": false
+		},
+		"Colour-channel": {
+			"name": "Colour channel",
+			"description": "The colour channel that the image is on.\nI do <cr>not</c> recommend changing this.",
+			"type": "int",
+			"default": 1010,
+			"min": 1,
+			"max": 1020
+		},
+		"Scale": {
+			"type": "int",
+			"default": 1,
+			"name": "Scale",
+			"min": 0.1,
+			"max": 100,
+			"description": "The size of the image."
+		},
+		"Z-order": {
+			"type": "int",
+			"default": 1,
+			"name": "Z order",
+			"min": -1000,
+			"max": 1000,
+			"description": "The Z order the first object is placed on. I would <cr>not</c> change this unless your reducing it."
+		},
+		"Z-layer": {
+			"type": "string",
+			"name": "Z layer",
+			"description": "The z layer the objects will be placed on.",
+			"default": "B1",
+			"one-of": [ "B5", "B4", "B3", "B2", "B1", "T1", "T2", "T3", "T4", "default" ]
+		},
+		"tags": [
+			"editor",
+			"offline",
+			"utility"
+		]
+	}
+}
