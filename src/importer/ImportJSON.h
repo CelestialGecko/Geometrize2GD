@@ -29,6 +29,8 @@ private:
 	int startingZ = 1;
     float scale = 1.0f;
 	int colourChannel = 1010;
+	bool useRects = true;
+	bool useCircles = true;
 
     // dynamic values
     std::ostringstream objInLevel;

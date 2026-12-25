@@ -103,7 +103,9 @@ std::string ImportJSON::Parse(const matjson::Value& json) {
         if (auto objType = shape["type"].asInt()) {
             if (validCircles.contains(objType.unwrap())) {
 
-				manageCircles(shape);
+				if (!useCircles) continue;
+
+                manageCircles(shape);
 
                 if (scaleX <= 0.0f || scaleY <= 0.0f) continue;
 
@@ -113,6 +115,8 @@ std::string ImportJSON::Parse(const matjson::Value& json) {
                     << ",129," << scaleY << ",372,1;";
             }
             else if (validRectangles.contains(objType.unwrap())) {
+                
+				if (!useRects) continue;
 
 				manageRectangles(shape);
 
@@ -129,7 +133,7 @@ std::string ImportJSON::Parse(const matjson::Value& json) {
         currentZ++;
     }
 
-    FLAlertLayer::create("Success!", std::to_string(currentZ), "OK")->show();
+    //FLAlertLayer::create("Success!", std::to_string(currentZ), "OK")->show();
     return objInLevel.str();
 }
 
@@ -220,4 +224,9 @@ void ImportJSON::RGBtoHSV(float& r, float& g, float& b) const {
 
 void ImportJSON::UpdateSettings() {
 	// update settings here
+	startingZ = Mod::get()->getSettingValue<int>("Z-order");
+	scale = Mod::get()->getSettingValue<float>("Scale");
+	colourChannel = Mod::get()->getSettingValue<int>("Colour-channel");
+	useCircles = Mod::get()->getSettingValue<bool>("Circles");
+	useRects = Mod::get()->getSettingValue<bool>("Rectangles");
 }
