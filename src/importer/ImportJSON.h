@@ -35,10 +35,11 @@ private:
     // dynamic values
     std::ostringstream objInLevel;
 	int currentZ = 1;
+    bool isWeb = false;
 
     // valid types, only circles and rectangle things for now
-    const std::set<int> validCircles = { 8, 16, 32 };
-	const std::set<int> validRectangles = { 1, 2 };
+    const std::set<int> validCircles = { 8, 16, 32, 3, 5, 4 };
+	const std::set<int> validRectangles = { 1, 2, 0 };
 
     // runtime values
     float posX;

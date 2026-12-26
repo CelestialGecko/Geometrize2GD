@@ -29,6 +29,7 @@ void ImportJSON::ImportObjects(const std::string& p) {
                 }
             }
         );
+        return;
     }
 
     auto json = geode::utils::file::readJson(p);
@@ -51,6 +52,10 @@ void ImportJSON::ImportObjects(const std::string& p) {
 
     if (auto t = jsonObj["shapes"].asArray()) {
         jsonObj = t.unwrap();
+        isWeb = false;
+    }
+    else if (jsonObj.asArray().isOk()) {
+        isWeb = true;
     }
     else {
         geode::createQuickPopup(
@@ -82,8 +87,8 @@ std::string ImportJSON::Parse(const matjson::Value& json) {
 	objInLevel.str("");
     
     for (auto shape : json) {
-        auto objScore = shape["score"].asDouble();
-        if (objScore.unwrap() <= 0) continue;
+        auto objScore = shape["score"].asFloat();
+        //if (objScore.unwrap() <= 0) continue;
 
         posX = obj->getPositionX();
         posY = obj->getPositionY();
