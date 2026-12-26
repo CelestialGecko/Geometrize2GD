@@ -25,6 +25,8 @@ private:
 
 	GameObject* obj = nullptr;
 
+    std::function<float()> cantUnwrapCall;
+
     // settings values
 	int startingZ = 1;
     float scale = 1.0f;
@@ -36,6 +38,7 @@ private:
     std::ostringstream objInLevel;
 	int currentZ = 1;
     bool isWeb = false;
+    bool hasFailed = false;
 
     // valid types, only circles and rectangle things for now
     const std::set<int> validCircles = { 8, 16, 32, 3, 5, 4 };
@@ -61,8 +64,11 @@ private:
     void manageCircles(matjson::Value& shape);
 	void manageRectangles(matjson::Value& shape);
 
+    void ErrorMessage(const std::string& msg) const;
+    float CantUnwrap();
+
 public:
-    ImportJSON() {};
+    ImportJSON() { cantUnwrapCall = std::bind(&ImportJSON::CantUnwrap, this); }
     ~ImportJSON() {};
 
     // importing the art
