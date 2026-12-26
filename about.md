@@ -11,4 +11,4 @@ Use either [Geometrize Web Demo](https://www.samcodes.co.uk/project/geometrize-h
 
 ## Credits
 
-- **sh1ne_dev** (Originally made a Geometrize2GD mod, this mod code wise is quite different but tries to achieve the same goal.)
+- **sh1ne_dev** (Originally made a [Geometrize2GD](https://github.com/sh1ne-dev/Geometrize2GD) mod, this mod code wise is quite different but tries to achieve the same goal.)
