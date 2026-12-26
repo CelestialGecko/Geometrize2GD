@@ -15,7 +15,7 @@
 	},
 	"id": "grian.geometrize2gd",
 	"name": "Geometrize2GD",
-	"version": "v1.0.0",
+	"version": "v1.0.1",
 	"developer": "Grian",
 	"description": "A mod that imports JSON files from the popular program Geometrize",
 	"dependencies": {
