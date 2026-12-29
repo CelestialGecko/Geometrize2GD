@@ -15,7 +15,7 @@
 	},
 	"id": "grian.geometrize2gd",
 	"name": "Geometrize2GD",
-	"version": "v1.0.1",
+	"version": "v1.0.2",
 	"developer": "Grian",
 	"description": "A mod that imports JSON files from the popular program Geometrize",
 	"dependencies": {
@@ -27,8 +27,8 @@
 	},
 	"links": {
 		"community": "https://celestialgecko.github.io/discord/",
-		"source": "https://github.com/CelestialGecko/Art-importer",
-		"homepage": "https://www.youtube.com/@Geck"
+		"source": "https://github.com/CelestialGecko/Geometrize2GD",
+		"homepage": "https://github.com/CelestialGecko/Geometrize2GD/wiki/guide"
 	},
 	"settings": {
 		"Rectangles": {
