@@ -62,11 +62,11 @@ MainMenu* MainMenu::create(CCArray* startObj, ImportJSON* importer) {
 void MainMenu::openInfo(CCObject* sender) {
     geode::createQuickPopup(
         "Info",
-        "Imports JSON files into the editor using different shaped objects.\nOnly works with <cg>.JSON</c> files.\nIf your file refuses to import then join my discord to get <cg>help</c>.",
-        "OK", "Get help",
+        "Imports JSON files into the editor using different shaped objects.\nOnly works with <cg>.JSON</c> files.\nIf you dont know how to use this then use the <cg>guide</c>.",
+        "OK", "Guide",
         [](auto, bool btn2) {
             if (btn2) {
-                web::openLinkInBrowser("https://celestialgecko.github.io/discord/");
+                web::openLinkInBrowser("https://github.com/CelestialGecko/Geometrize2GD/wiki/guide");
             }
         }
     );

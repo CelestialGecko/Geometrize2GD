@@ -2,6 +2,7 @@
 
 - Fixed changelog
 - Fixed errors in about.md and mod.json
+- Added guide to info popup
 
 # 1.0.1
 
