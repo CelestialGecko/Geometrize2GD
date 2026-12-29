@@ -64,6 +64,7 @@ void ImportJSON::ImportObjects(const std::string& p) {
     closeMenu();
 }
 
+// parses the JSON into a format that the GD level editor can understand
 std::string ImportJSON::Parse(const matjson::Value& json) {
     
     currentZ = startingZ;
